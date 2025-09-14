@@ -1,0 +1,103 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.stopwatch {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+.time-display {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    color: #00f5ff;
+    text-shadow: 0 0 15px #00f5ff, 0 0 30px #00f5ff;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: transform 0.2s, background 0.3s;
+    color: #fff;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.start {
+    background: #28a745;
+}
+
+.pause {
+    background: #ffc107;
+    color: #000;
+}
+
+.reset {
+    background: #dc3545;
+}
+
+.lap {
+    background: #007bff;
+}
+
+.laps {
+    max-height: 150px;
+    overflow-y: auto;
+    margin-top: 10px;
+    text-align: left;
+    font-size: 0.9rem;
+    padding-right: 10px;
+}
+
+.laps div {
+    margin-bottom: 5px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+@media (max-width: 500px) {
+    .time-display {
+        font-size: 2.2rem;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
